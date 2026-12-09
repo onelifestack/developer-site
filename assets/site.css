@@ -84,7 +84,7 @@ section.alt { background: var(--bg-alt); }
 .app .links { margin-top: .5em; gap: 8px; }
 .app .btn { min-height: 44px; padding: 0 16px; font-size: .92rem; }
 .pill { display: inline-block; padding: 1px 10px; border-radius: 99px; font-size: .8rem; font-weight: 700; }
-.pill.beta, .pill.live { color: var(--beta-fg); background: var(--beta-bg); }
+.pill.beta, .pill.live, .pill.testing { color: var(--beta-fg); background: var(--beta-bg); }
 .pill.soon { color: var(--soon-fg); background: var(--soon-bg); }
 
 /* articles */
